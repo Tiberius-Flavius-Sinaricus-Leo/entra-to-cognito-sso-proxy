@@ -1,0 +1,21 @@
+[project]
+name = "entra-to-cognito-sso-proxy"
+version = "0.1.0"
+description = "This is a sso identity broker proxy for a very narrowed use case"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "aws-lambda-powertools>=3.29.0",
+  "boto3>=1.40.0",
+  "cryptography>=49.0.0",
+  "python-jose[cryptography]>=3.5.0",
+]
+
+[dependency-groups]
+dev = [
+    "moto>=5.2.2",
+    "pytest>=9.1.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["test"]
